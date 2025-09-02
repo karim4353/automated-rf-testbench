@@ -1,0 +1,55 @@
+tests:
+  rssi_vs_power:
+    parameters:
+      - tx_power: 10
+        frequency: 868000000
+      - tx_power: 12
+        frequency: 868000000
+      - tx_power: 14
+        frequency: 868000000
+      - tx_power: 16
+        frequency: 868000000
+  rssi_vs_attenuation:
+    parameters:
+      - attenuation: 0
+        frequency: 868000000
+      - attenuation: 10
+        frequency: 868000000
+      - attenuation: 20
+        frequency: 868000000
+      - attenuation: 30
+        frequency: 868000000
+  packet_loss_vs_interference:
+    parameters:
+      - interference_level: 0
+        frequency: 868000000
+      - interference_level: 1
+        frequency: 868000000
+      - interference_level: 2
+        frequency: 868000000
+  power_vs_battery:
+    parameters:
+      - tx_power: 10
+        frequency: 868000000
+      - tx_power: 12
+        frequency: 868000000
+      - tx_power: 14
+        frequency: 868000000
+      - tx_power: 16
+        frequency: 868000000
+  frequency_drift:
+    parameters:
+      - duration: 60
+        frequency: 868000000
+      - duration: 120
+        frequency: 868000000
+      - duration: 300
+        frequency: 868000000
+  ber_testing:
+    parameters:
+      - packet_count: 100
+        frequency: 868000000
+      - packet_count: 500
+        frequency: 868000000
+      - packet_count: 1000
+        frequency: 868000000

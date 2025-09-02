@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.pip_cache/
+
+# Firmware
+firmware/*.o
+firmware/*.elf
+firmware/*.hex
+firmware/*.bin
+
+# Results
+results/logs/*.csv
+results/plots/*.png
+stretch/ml_predictor/model.pkl
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Miscellaneous
+*.log
+*.bak
+*.tmp
